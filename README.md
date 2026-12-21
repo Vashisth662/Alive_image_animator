@@ -21,7 +21,7 @@ Built with C++17, raylib, raygui, the Win32 API and FFmpeg.
 Requirements: MinGW-w64 and CMake 3.16+ on your PATH.
 
 ```bat
-cd AliveImageAnimator
+
 build.bat
 ```
 
